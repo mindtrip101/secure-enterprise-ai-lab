@@ -1,0 +1,5 @@
+flowchart LR
+  user[Client] -->|X-API-Key| api[FastAPI Service]
+  api -->|rate limit| redis[(Redis)]
+  api -->|JSON logs| stdout[(stdout)]
+  api -->|mock LLM call| llm[(LLM/Upstream - placeholder)]
